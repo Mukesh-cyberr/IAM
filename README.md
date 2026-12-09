@@ -204,7 +204,7 @@ The AWS Management Console should now open under the IAM user `student01`.
 
 <!-- Add Screenshot 6 here -->
 
-<img width="1917" height="1145" alt="image" src="https://github.com/user-attachments/assets/8aa69c12-c2c6-4304-b4c7-6ea0e4817a42" />
+<img width="603" height="265" alt="image" src="https://github.com/user-attachments/assets/397615ed-b557-40ae-8c3c-4afc03884173" />
 
 ---
 
